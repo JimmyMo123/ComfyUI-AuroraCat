@@ -46,6 +46,14 @@ Use the connection check in Agent Settings after changing a provider configurati
 
 With a model connected, try asking the Agent to build a workflow that creates and saves a solid-color 512 × 512 image. In the default preview mode, review the proposed nodes, settings, and connections before applying the changes or applying and running them. Automatic mode can apply and run explicit build or repair requests. If validation or execution fails, the Agent can attempt one repair and rerun. You can undo the Agent's changes from the chat while the canvas still matches the version it applied.
 
+## Support the project
+
+If you enjoy using Aurora Cat, you can make a voluntary donation. Scan a QR code with Alipay or WeChat Pay.
+
+| Alipay | WeChat Pay |
+| --- | --- |
+| [<img src="docs/support/alipay.png" alt="Alipay donation QR code" width="200">](docs/support/alipay.png) | [<img src="docs/support/wechat-pay.png" alt="WeChat Pay donation QR code" width="200">](docs/support/wechat-pay.png) |
+
 ## License and credits
 
 The original closerAI Aurora Cat code is licensed under [GNU GPL v3.0](LICENSE).
