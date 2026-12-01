@@ -1,0 +1,11 @@
+{
+  "api": {
+    "base_url": "",
+    "api_key": "",
+    "model": ""
+  },
+  "hermes": {
+    "base_url": "http://127.0.0.1:8642/v1",
+    "api_key": ""
+  }
+}
